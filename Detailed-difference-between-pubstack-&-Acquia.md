@@ -7,3 +7,9 @@
 | libxml        | v2.7.8    | v2.7.6   |
 | GD Version    | 2.1.1-dev | v2.1.0   |
 | libJPEG       | v8        | v6b      |
+
+
+
+| Apache Modules  | pubstack  | Acquia   |
+| --------------- |:---------:| --------:|
+| Apache          | v2.4.9   | vxxx      |
