@@ -49,7 +49,7 @@ Installing the 'vagrant-vbguest' plugin. This can take a few minutes...
 Installed the plugin 'vagrant-vbguest (0.10.0)'!
 </pre>
 ... then there is also a bug in the VirtualBox Guest Additions installer that doesn't quite complete the installation process.  Once you have the correct version of VirtualBox installed on the guest machine, run `vagrant ssh` and create the following symlink:
-
+<pre>
 vagrant@precise64:~$**sudo ln -s /opt/VBoxGuestAdditions-4.3.14/lib/VBoxGuestAdditions /usr/lib/VBoxGuestAdditions**
-
+</pre>
 That should sync up your host and guest machines' VirtualBox versions.
