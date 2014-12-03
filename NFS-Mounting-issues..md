@@ -1,9 +1,9 @@
 If you get the following error when trying to run `vagrant up`:
-`mount -o vers=3 192.168.62.1:'/Users/example/Documents/example/example.lamp/example.com' /var/www`
-`The following SSH command responded with a non-zero exit status.`
-`Vagrant assumes that this means the command failed!`
+    mount -o vers=3 192.168.62.1:'/Users/example/Documents/example/example.lamp/example.com' /var/www
+    The following SSH command responded with a non-zero exit status.
+    Vagrant assumes that this means the command failed!
 
-`mount -o vers=3 192.168.62.1:'/Users/example/Documents/example/example.lamp/example.com' /var/www`
+    mount -o vers=3 192.168.62.1:'/Users/example/Documents/example/example.lamp/example.com' /var/www
 ...there a number of possible fixes!
 
 1) First of all, if this error first occurs, after shutting down or restarting your computer without running `vagrant halt`, then **you likely have an orphaned VirtualBox or boxes that need to be removed.** 
