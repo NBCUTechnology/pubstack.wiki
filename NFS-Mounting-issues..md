@@ -19,35 +19,35 @@ Run `vagrant destroy` to remove the current VM, then open the VirtualBox UI and 
 4) **You might have a damaged /etc/hosts file.**  Make sure there is a "127.0.0.1  localhost" entry.
 
 5) Finally, **it may simply be due to a mismatch in VirtualBox versions on the host and guest machines.**  The easiest way to resolve this is to install the vagrant-vbguest vagrant plug-in.  I found this to be kind of tricky, here were the steps I took:
+<pre>
+Peacocks-MacBook-Pro:pubstack peacock$ **vagrant plugin install vagrant-vbguest**
+Installing the 'vagrant-vbguest' plugin. This can take a few minutes...
+Bundler, the underlying system Vagrant uses to install plugins,
+reported an error. The error is shown below. These errors are usually
+caused by misconfigured plugin installations or transient network
+issues. The error from Bundler is:
 
-`Peacocks-MacBook-Pro:pubstack peacock$ **vagrant plugin install vagrant-vbguest**`
-`Installing the 'vagrant-vbguest' plugin. This can take a few minutes...`
-`Bundler, the underlying system Vagrant uses to install plugins,`
-`reported an error. The error is shown below. These errors are usually`
-`caused by misconfigured plugin installations or transient network`
-`issues. The error from Bundler is:`
-
-`An error occurred while installing nokogiri (1.6.5), and Bundler cannot continue.`
-`Make sure that `gem install nokogiri -v '1.6.5'` succeeds before bundling.`
-`Peacocks-MacBook-Pro:pubstack peacock$ `
-`Peacocks-MacBook-Pro:pubstack peacock$ **gem install --install-dir ~/.vagrant.d/gems nokogiri -v '1.6.5'**`
-`ERROR:  While executing gem ... (Errno::EACCES)`
-    `Permission denied - /Users/peacock/.vagrant.d/gems/gems/nokogiri-1.6.5/.autotest`
-`Peacocks-MacBook-Pro:pubstack peacock$ `
-`Peacocks-MacBook-Pro:pubstack peacock$ **sudo !!**`
-`sudo gem install --install-dir ~/.vagrant.d/gems nokogiri -v '1.6.5'`
-`Password:`
-`Building native extensions.  This could take a while...`
-`Successfully installed nokogiri-1.6.5`
-`Parsing documentation for nokogiri-1.6.5`
-`unable to convert "\xCA" from ASCII-8BIT to UTF-8 for lib/nokogiri/nokogiri.bundle, skipping`
-`Installing ri documentation for nokogiri-1.6.5`
-`1 gem installed`
-`Peacocks-MacBook-Pro:pubstack peacock$ `
-`Peacocks-MacBook-Pro:pubstack peacock$ **vagrant plugin install vagrant-vbguest**`
-`Installing the 'vagrant-vbguest' plugin. This can take a few minutes...`
-`Installed the plugin 'vagrant-vbguest (0.10.0)'!`
-
+An error occurred while installing nokogiri (1.6.5), and Bundler cannot continue.
+Make sure that `gem install nokogiri -v '1.6.5'` succeeds before bundling.
+Peacocks-MacBook-Pro:pubstack peacock$ 
+Peacocks-MacBook-Pro:pubstack peacock$ **gem install --install-dir ~/.vagrant.d/gems nokogiri -v '1.6.5'**
+ERROR:  While executing gem ... (Errno::EACCES)
+    `Permission denied - /Users/peacock/.vagrant.d/gems/gems/nokogiri-1.6.5/.autotest
+Peacocks-MacBook-Pro:pubstack peacock$ 
+Peacocks-MacBook-Pro:pubstack peacock$ **sudo !!**
+sudo gem install --install-dir ~/.vagrant.d/gems nokogiri -v '1.6.5'
+Password:
+Building native extensions.  This could take a while...
+Successfully installed nokogiri-1.6.5
+Parsing documentation for nokogiri-1.6.5
+unable to convert "\xCA" from ASCII-8BIT to UTF-8 for lib/nokogiri/nokogiri.bundle, skipping
+Installing ri documentation for nokogiri-1.6.5
+1 gem installed
+Peacocks-MacBook-Pro:pubstack peacock$ 
+Peacocks-MacBook-Pro:pubstack peacock$ **vagrant plugin install vagrant-vbguest**
+Installing the 'vagrant-vbguest' plugin. This can take a few minutes...
+Installed the plugin 'vagrant-vbguest (0.10.0)'!
+</pre>
 ... then there is also a bug in the VirtualBox Guest Additions installer that doesn't quite complete the installation process.  Once you have the correct version of VirtualBox installed on the guest machine, run `vagrant ssh` and create the following symlink:
 
 vagrant@precise64:~$**sudo ln -s /opt/VBoxGuestAdditions-4.3.14/lib/VBoxGuestAdditions /usr/lib/VBoxGuestAdditions**
