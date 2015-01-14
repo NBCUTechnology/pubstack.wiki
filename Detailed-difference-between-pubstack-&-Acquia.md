@@ -7,6 +7,8 @@
 | libxml        | v2.7.8    | v2.7.6   |
 | GD Version    | 2.1.1-dev | v2.1.0   |
 | libJPEG       | v8        | v6b      |
+| Memcached     | 1.4.13    | 1.4.5    |
+| PECL Memcache | 3.0.8 (rev 329835) | 3.0.8 (rev 329835) |
 
 
 
