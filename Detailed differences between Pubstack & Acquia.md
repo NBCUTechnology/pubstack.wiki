@@ -15,4 +15,4 @@
 
 | Apache Modules  | pubstack  | Acquia   |
 | --------------- |:---------:| --------:|
-| Apache          | v2.4.9   | vxxx      |
+| Apache          | v2.4.9    | v2.2.14  |
