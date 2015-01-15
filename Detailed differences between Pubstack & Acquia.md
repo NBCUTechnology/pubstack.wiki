@@ -1,4 +1,4 @@
-| PHP Modules   | pubstack  | Acquia   |
+| PHP Modules   | pubstack  | Acquia   | PR Env |
 | ------------- |:---------:| --------:|
 | PHP-FPM       | v5.5.12   | v5.5.11  |
 | APCu Support  | v4.0.4    | v4.0.2   |
