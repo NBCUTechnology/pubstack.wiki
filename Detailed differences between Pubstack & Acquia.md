@@ -1,6 +1,6 @@
 | PHP Modules   | pubstack  | Acquia   | PR Env |
 | ------------- | --------- | -------- | ------ |
-| PHP-FPM       | v5.5.12   | v5.5.11  |
+| PHP-FPM       | v5.5.12   | v5.5.11  | v5.5.19| 
 | APCu Support  | v4.0.4    | v4.0.2   |
 | OpenSSL       | v1.0.1    | v0.9.8k  |
 | ZLib Version  | v1.2.3.4  | v1.2.3.3 |
